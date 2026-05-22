@@ -1,0 +1,6 @@
+{
+  "name": "Arisan Bani Mudawi",
+  "description": "Aplikasi pelacak progress iuran, pengelolaan anggota, histori pembayaran, konfirmasi transfer via WhatsApp, dan pengingat pembayaran arisan keluarga Bani Mudawi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
